@@ -27,69 +27,7 @@ series: ["Fund Your Freedom"]
 
 ### **म्यूचुअल फंड के दस विस्तृत और अनिवार्य सिद्धांत**
 
-<svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg">
-  <!-- Professional Style Definitions -->
-  <defs>
-    <filter id="shadow">
-      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.1"/>
-    </filter>
-  </defs>
-
-  <rect width="1000" height="500" fill="#ffffff" rx="12"/>
-  
-  <!-- Header -->
-  <text x="500" y="50" font-family="Inter, sans-serif" font-size="24" fill="#0f172a" font-weight="800" text-anchor="middle">HOW THE MUTUAL FUND MACHINE WORKS</text>
-  <text x="500" y="75" font-family="Inter, sans-serif" font-size="14" fill="#64748b" text-anchor="middle">म्यूचुअल फंड की कार्यप्रणाली और मुख्य १० सिद्धांत</text>
-
-  <!-- Flow: Investor -> AMC -> Market -->
-  
-  <!-- 1. The Investor Pool -->
-  <g filter="url(#shadow)">
-    <rect x="50" y="150" width="180" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-    <text x="140" y="190" font-family="Inter, sans-serif" font-size="16" fill="#1e293b" font-weight="700" text-anchor="middle">INVESTORS</text>
-    <text x="140" y="215" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Pooling Capital</text>
-    <text x="140" y="245" font-family="Inter, sans-serif" font-size="11" fill="#2563eb" font-weight="bold" text-anchor="middle">#9 QUANTUM</text>
-  </g>
-
-  <!-- Arrow -->
-  <path d="M 230 210 L 320 210" stroke="#cbd5e1" stroke-width="2" marker-end="url(#arrowhead)"/>
-  
-  <!-- 2. The AMC / Fund Manager -->
-  <g filter="url(#shadow)">
-    <rect x="330" y="130" width="340" height="160" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
-    <text x="500" y="165" font-family="Inter, sans-serif" font-size="18" fill="#1e40af" font-weight="800" text-anchor="middle">ASSET MANAGEMENT (AMC)</text>
-    <text x="500" y="190" font-family="Inter, sans-serif" font-size="12" fill="#1e40af" text-anchor="middle">Professional Management | ARN-76668</text>
-    
-    <!-- Inner Tenets -->
-    <rect x="350" y="210" width="140" height="60" rx="6" fill="#ffffff" stroke="#dbeafe"/>
-    <text x="420" y="235" font-family="Inter, sans-serif" font-size="11" fill="#1e293b" font-weight="bold" text-anchor="middle">#5 EXPENSE RATIO</text>
-    <text x="420" y="255" font-family="Inter, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">The Compounding Drag</text>
-    
-    <rect x="510" y="210" width="140" height="60" rx="6" fill="#ffffff" stroke="#dbeafe"/>
-    <text x="580" y="235" font-family="Inter, sans-serif" font-size="11" fill="#1e293b" font-weight="bold" text-anchor="middle">#4 NAV &amp; UNITS</text>
-    <text x="580" y="255" font-family="Inter, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Daily Fluctuations</text>
-  </g>
-
-  <!-- Arrow -->
-  <path d="M 670 210 L 760 210" stroke="#cbd5e1" stroke-width="2"/>
-
-  <!-- 3. The Securities / Market -->
-  <g filter="url(#shadow)">
-    <rect x="770" y="150" width="180" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-    <text x="860" y="190" font-family="Inter, sans-serif" font-size="16" fill="#1e293b" font-weight="700" text-anchor="middle">SECURITIES</text>
-    <text x="860" y="215" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Equity | Debt | Gilts</text>
-    <text x="860" y="245" font-family="Inter, sans-serif" font-size="11" fill="#2563eb" font-weight="bold" text-anchor="middle">#3 THE MIRROR RISK</text>
-  </g>
-
-  <!-- The Risk-Return Spectrum at the bottom -->
-  <line x1="100" y1="380" x2="900" y2="380" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
-  <text x="100" y="410" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">LOW RISK (Liquid/Gilt)</text>
-  <text x="900" y="410" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">HIGH RISK (Equity)</text>
-  <circle cx="100" cy="380" r="6" fill="#94a3b8"/>
-  <circle cx="900" cy="380" r="6" fill="#ef4444"/>
-  
-  <text x="500" y="460" font-family="Inter, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-style="italic">"The risk of a fund is the risk of what it buys." | Tenet #3</text>
-</svg>
+![म्यूचुअल फंड मशीन डायग्राम](/images/mutual-fund-machine.svg)
 
 **1. समानता का भ्रम (The Illusion of Equality)**
 
