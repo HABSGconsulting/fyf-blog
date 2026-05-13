@@ -1,9 +1,7 @@
-# If your site is in 'https', then make sure your base url isn't written using 'http' otherwise your sitemap would
-# contain http (as opposeed to https) URLs. This would affect Google indexing of your URLs.
-baseURL: "https://adityatelange.github.io/hugo-PaperMod/"
-title: PaperMod
-copyright: "© [PaperMod Contributors](https://github.com/adityatelange/hugo-PaperMod/graphs/contributors)"
-theme: [hugo-PaperMod]
+baseURL: "/"
+title: "Fund Your Freedom Blog"
+copyright: "© 2026 Fund Your Freedom"
+theme: ["hugo-PaperMod"]
 
 enableInlineShortcodes: true
 enableRobotsTXT: true
@@ -12,19 +10,18 @@ buildFuture: false
 buildExpired: false
 enableEmoji: true
 pygmentsUseClasses: true
-mainsections: ["posts", "papermod"]
+mainsections: ["posts"]
 
 minify:
   disableXML: true
-  # minifyOutput: true
 
 pagination:
   disableAliases: false
-  pagerSize: 3
+  pagerSize: 5
 
 languages:
   en:
-    languageName: "English"
+    label: "English"
     weight: 1
     taxonomies:
       category: categories
@@ -40,74 +37,43 @@ languages:
           weight: 2
         - name: Search
           url: search/
-          weight: 2
+          weight: 3
         - name: Tags
           url: tags/
           weight: 4
-        - name: "Docs (Wiki)"
-          url: https://github.com/adityatelange/hugo-PaperMod/wiki/
-
-  fr:
-    languageName: "French"
+  hi:
+    title: "आर्थिक स्वतंत्रता की ओर"
+    copyright: "© 2026 आर्थिक स्वतंत्रता की ओर"
+    label: "हिंदी"
     weight: 2
-    title: PaperModL2
     taxonomies:
-      category: FRcategories
-      tag: FRtags
-      series: FRseries
+      category: categories
+      tag: tags
+      series: series
     menu:
       main:
-        - name: Archive
-          url: archives/
-          weight: 5
-        - name: FRTags
-          url: frtags
-          weight: 10
-        - name: FRCategories
-          url: frcategories
-          weight: 10
-        - name: FRSeries
-          url: frseries
-          weight: 10
-        - name: External
-          url: "https://github.com/adityatelange/hugo-PaperMod/wiki/Features#profile-mode"
-
-    # custom params for each language should be under [langcode].parms - hugo v0.120.0
-    params:
-      languageAltTitle: French
-      profileMode:
-        enabled: true
-        title: PaperMod
-        imageUrl: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&h=200"
-        imageTitle: ProfileMode image
-        # imageWidth: 120
-        # imageHeight: 120
-        subtitle: "☄️ Fast | ☁️ Fluent | 🌙 Smooth | 📱 Responsive"
-        buttons:
-          - name: Blog
-            url: posts
-          - name: Profile Mode
-            url: https://github.com/adityatelange/hugo-PaperMod/wiki/Features#profile-mode
-
-  fa:
-    languageName: "Farsi"
-    languagedirection: rtl
-    weight: 3
-    title: PaperMod RTL
-    taxonomies:
-      category: FAcategories
-      tag: FAtags
-      series: FAseries
-    menu:
-      main:
-        - name: FATags
-          url: fatags
-          weight: 10
-    # custom params for each language should be under [langcode].parms - hugo v0.120.0
+        - name: परिचय
+          url: about
+          weight: 1
+        - name: संग्रह
+          url: archives
+          weight: 2
+        - name: खोज
+          url: search/
+          weight: 3
+        - name: टैग
+          url: tags/
+          weight: 4
     params:
       homeInfoParams:
-        Title: "Hi there \U0001F44B"
-        Content: Welcome to RTL layout
+        Title: "पठन कक्ष में आपका स्वागत है"
+        Content: |
+          **आर्थिक स्वतंत्रता की ओर** के लिए समर्पित ब्लॉग स्पेस में आपका स्वागत है।
+
+          जबकि हमारी मुख्य वेबसाइट हमारे म्यूचुअल फंड वितरण सेवाओं का प्राथमिक केंद्र है, यह स्थान जानबूझकर न्यूनतम रखा गया है ताकि आप केवल बाजार अंतर्दृष्टि, वस्तुनिष्ठ विश्लेषण और धन निर्माण के सिद्धांतों पर ध्यान केंद्रित कर सकें।
+          - हमारे नवीनतम गहरी समझ लेख पढ़ें जो म्यूचुअल फंड ऑफ़रिंग्स और स्मार्ट डेट फंड रणनीतियों पर आधारित हैं।
+          - ऐसी शैक्षिक अंतर्दृष्टियों का अन्वेषण करें जो आपको आपकी आकस्मिक वित्तीय लक्ष्यों को नेविगेट करने में मदद करती हैं।
+          - पिछले लेख पढ़ने के लिए [संग्रह](/hi/archives/) ब्राउज़ करें या विशिष्ट विषयों के लिए [टैग](/hi/tags/) द्वारा खोजें।
 
 outputFormats:
   llms:
@@ -124,99 +90,38 @@ outputs:
     - llms
 
 params:
-  env: production # to enable google analytics, opengraph, twitter-cards and schema.
-  description: "Theme PaperMod - https://github.com/adityatelange/hugo-PaperMod"
-  author: Theme PaperMod
-  # author: ["Me", "You"] # multiple authors
+  env: production
+  description: "The dedicated blog for Fund Your Freedom. Expert articles on mutual funds, debt funds, and wealth creation."
+  author: "Akhilesh"
 
   defaultTheme: auto
-  # disableThemeToggle: true
   ShowShareButtons: true
   ShowReadingTime: true
-  # disableSpecial1stPost: true
-  displayFullLangName: true
+  displayFullLangName: false
   ShowPostNavLinks: true
   ShowBreadCrumbs: true
-  ShowCodeCopyButtons: true
+  ShowCodeCopyButtons: false
   ShowRssButtonInSectionTermList: true
   ShowAllPagesInArchive: true
   ShowPageNums: true
   ShowToc: true
-  # comments: false
+  
   images: ["images/papermod-cover.png"]
 
-  profileMode:
-    enabled: false
-    title: PaperMod
-    imageUrl: "#"
-    imageTitle: my image
-    # imageWidth: 120
-    # imageHeight: 120
-    buttons:
-      - name: Archives
-        url: archives
-      - name: Tags
-        url: tags
-
   homeInfoParams:
-    Title: "PaperMod's Demo"
+    Title: "Welcome to the Reading Room"
     Content: |
-      A clean, fast, and responsive Hugo theme built for a polished reading experience. [Read more..](/about/)
-      - Lightweight by design, with a modern layout that keeps your content front and center.
-      - Explore the [Docs (Wiki)](https://github.com/adityatelange/hugo-PaperMod/wiki/) to learn more about features and configuration.
-      - Support the project on [GitHub](https://github.com/adityatelange/hugo-PaperMod) and share it with others who love minimalistic designs.
-      - PaperMod is inspired by the [Paper](https://github.com/nanxiaobei/hugo-paper/tree/4330c8b12aa48bfdecbcad6ad66145f679a430b3) theme.
+      Welcome to the dedicated blog space for **Fund Your Freedom**. 
+      
+      While our main website serves as the primary hub for our mutual fund distribution services, this space is kept intentionally minimal so you can focus purely on market insights, objective analysis, and wealth creation principles. 
+      - Read our latest deep-dives on mutual fund offerings and smart debt fund strategies.
+      - Explore educational insights tailored to help you navigate your incidental financial goals.
+      - Browse the [Archive](/archives/) to read past articles or search by [Tags](/tags/) for specific topics.
 
   socialIcons:
-    - name: github
-      title: View Source on Github
-      url: "https://github.com/adityatelange/hugo-PaperMod"
-    - name: Discord
-      title: Join discord community
-      url: "https://discord.gg/ahpmTvhVmp"
-    - name: X
-      title: Share PaperMod on X/Twitter
-      url: "https://x.com/intent/tweet/?text=Checkout%20Hugo%20PaperMod%20%E2%9C%A8%0AA%20fast,%20clean,%20responsive%20Hugo%20theme.&url=https://github.com/adityatelange/hugo-PaperMod&hashtags=Hugo,PaperMod"
-    - name: KoFi
-      title: Buy me a Ko-Fi :)
-      url: "https://ko-fi.com/adityatelange"
-
-  editPost:
-    URL: "https://github.com/adityatelange/hugo-PaperMod/tree/exampleSite/content"
-    Text: "Suggest Changes" # edit text
-    appendFilePath: true # to append file path to Edit link
-
-  # label:
-  # iconSVG: '<svg xmlns="http://www.w3.org/2000/svg" height="25" viewBox="0 -960 960 960" fill="currentColor"><path d="M320-240h320v-80H320v80Zm0-160h320v-80H320v80ZM240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h320l240 240v480q0 33-23.5 56.5T720-80H240Zm280-520v-200H240v640h480v-440H520ZM240-800v200-200 640-640Z"/></svg>'
-  # text: "Home"
-  # icon: icon.png
-  # iconHeight: 35
-
-  # analytics:
-  #     google:
-  #         SiteVerificationTag: "XYZabc"
-
-  assets:
-    disableHLJS: true
-  #     favicon: "<link / abs url>"
-  #     favicon16x16: "<link / abs url>"
-  #     favicon32x32: "<link / abs url>"
-  #     apple_touch_icon: "<link / abs url>"
-  #     safari_pinned_tab: "<link / abs url>"
-
-  # cover:
-  #     hidden: true # hide everywhere but not in structured data
-  #     hiddenInList: true # hide on list pages and home
-  #     hiddenInSingle: true # hide on single page
-
-  # fuseOpts:
-  #     isCaseSensitive: false
-  #     shouldSort: true
-  #     location: 0
-  #     distance: 1000
-  #     threshold: 0.4
-  #     minMatchCharLength: 0
-  #     keys: ["title", "permalink", "summary", "content"]
+    - name: email
+      title: Contact us via Email
+      url: "mailto:info@fundyourfreedom.in"
 
 markup:
   goldmark:
@@ -224,29 +129,6 @@ markup:
       unsafe: true
   highlight:
     noClasses: false
-    # anchorLineNos: true
-    # codeFences: true
-    # guessSyntax: true
-    # lineNos: true
-    # style: monokai
-
-# privacy:
-#   vimeo:
-#     disabled: false
-#     simple: true
-
-#   twitter:
-#     disabled: false
-#     enableDNT: true
-#     simple: true
-
-#   instagram:
-#     disabled: false
-#     simple: true
-
-#   youtube:
-#     disabled: false
-#     privacyEnhanced: true
 
 services:
   instagram:
