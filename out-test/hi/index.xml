@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Fund Your Freedom Blog</title>
+    <link>/hi/</link>
+    <description>Recent content on Fund Your Freedom Blog</description>
+    <image>
+      <title>Fund Your Freedom Blog</title>
+      <url>/images/papermod-cover.png</url>
+      <link>/images/papermod-cover.png</link>
+    </image>
+    <generator>Hugo -- 0.161.1</generator>
+    <language>hi</language>
+    <copyright>2026 Fund Your Freedom</copyright>
+    <lastBuildDate>Wed, 13 May 2026 12:00:00 +0530</lastBuildDate>
+    <atom:link href="/hi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>परिचय</title>
+      <link>/hi/about/</link>
+      <pubDate>Wed, 13 May 2026 12:00:00 +0530</pubDate>
+      <guid>/hi/about/</guid>
+      <description>धन बनाने वालों के लिए वित्तीय मार्गदर्शन और म्यूचुअल फंड की जानकारी।</description>
+    </item>
+  </channel>
+</rss>
