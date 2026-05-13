@@ -19,11 +19,19 @@ Why would an investor choose a mutual fund over direct investing? The logic rest
 
 **Exclusive Access:** Mutual funds can tap into "Money Market" instruments and high-value debt securities that are often out of reach for individual retail investors.
 
-**Tax Efficiency:** Certain schemes offer specific tax advantages, helping you keep more of what you earn.
+**Tax Efficiency:** Capital gains taxation is deferred until units are sold, which gives your investment more time to compound. Some investors with income below the tax threshold may even prefer dividends over capital gains to manage their taxable income.
 
 **Convenient Diversification:** With a single investment, you can own a slice of dozens of companies or government bonds, spreading your risk instantly.
 
 **Return Potential:** Professional oversight aims to optimize returns compared to passive or unmanaged holdings.
+
+| Benefit | Why it matters |
+| --- | --- |
+| Professional Expertise | Specialized research and active fund management can reduce errors and improve portfolio quality. |
+| Tax Treatment | Capital gains tax is deferred until you sell units; dividends can be attractive for low-income investors. |
+| Diversification | One fund can give exposure to many securities, lowering concentration risk. |
+| Liquidity | Mutual funds are easier to enter and exit than many direct investments. |
+| Return Potential | High-performing funds may justify the cost of active management. |
 
 ### **The Ten Essential Keys to Understanding Funds**
 
@@ -47,7 +55,7 @@ The Net Asset Value (NAV) represents the daily value of your units. It will fluc
 
 **5. The Expense Ratio Drag**
 
-Every fund house charges an annual fee to manage your money. While 1% or 2% sounds small, the "compounding drag" of these expenses over 20 years can significantly impact your final corpus. Always look for efficiency.
+Every fund house charges an annual fee to manage your money. Expenses can really be a drag, but paying a higher ratio for funds that are consistently beating their benchmarks can be worth every penny. The key is to separate low-value cost from high-value investment.
 
 **6. Liquidity and Exit Loads**
 
