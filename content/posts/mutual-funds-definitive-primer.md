@@ -35,7 +35,7 @@ Why would an investor choose a mutual fund over direct investing? The logic rest
 
 ### **The Ten Essential Keys to Understanding Funds**
 
-![Mutual Fund Machine Diagram](/images/mutual-fund-machine.svg)
+![Mutual Fund Machine Diagram](/images/mutual-funds-definitive-primer-diagram.svg)
 
 **1. The Illusion of Equality**
 
