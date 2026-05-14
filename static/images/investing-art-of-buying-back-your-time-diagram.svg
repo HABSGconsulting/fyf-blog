@@ -1,0 +1,41 @@
+<svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bridgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="500" fill="#ffffff" rx="16"/>
+  <text x="500" y="60" font-family="Inter, sans-serif" font-size="28" fill="#0f172a" font-weight="800" text-anchor="middle" letter-spacing="-1">THE PATH TO FINANCIAL FREEDOM</text>
+  <text x="500" y="90" font-family="Inter, sans-serif" font-size="16" fill="#64748b" text-anchor="middle">विवशता से विकल्प तक का सफर</text>
+  <g filter="url(#softShadow)">
+    <rect x="80" y="340" width="200" height="80" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="180" y="375" font-family="Inter, sans-serif" font-size="16" fill="#1e293b" font-weight="700" text-anchor="middle">EARNED INCOME</text>
+    <text x="180" y="395" font-family="Inter, sans-serif" font-size="14" fill="#64748b" text-anchor="middle">व्यावसायिक आय</text>
+  </g>
+  <g filter="url(#softShadow)">
+    <rect x="720" y="340" width="200" height="80" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="820" y="375" font-family="Inter, sans-serif" font-size="16" fill="#1e40af" font-weight="700" text-anchor="middle">RETIREMENT BY CHOICE</text>
+    <text x="820" y="395" font-family="Inter, sans-serif" font-size="14" fill="#2563eb" text-anchor="middle">स्वतंत्रता का मार्ग</text>
+  </g>
+  <path d="M 180 340 Q 500 120 820 340" fill="none" stroke="url(#bridgeGrad)" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+  <g>
+    <rect x="310" y="240" width="80" height="100" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="350" y="280" font-family="Inter, sans-serif" font-size="12" fill="#0f172a" font-weight="700" text-anchor="middle">TIMELINESS</text>
+    <text x="350" y="300" font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">समय की पाबंदी</text>
+  </g>
+  <g>
+    <rect x="460" y="180" width="80" height="160" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <text x="500" y="250" font-family="Inter, sans-serif" font-size="12" fill="#1e40af" font-weight="800" text-anchor="middle">QUANTUM</text>
+    <text x="500" y="270" font-family="Inter, sans-serif" font-size="11" fill="#2563eb" text-anchor="middle">बचत की मात्रा</text>
+  </g>
+  <g>
+    <rect x="610" y="240" width="80" height="100" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="650" y="280" font-family="Inter, sans-serif" font-size="12" fill="#0f172a" font-weight="700" text-anchor="middle">SELECTION</text>
+    <text x="650" y="300" font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">सही चुनाव</text>
+  </g>
+  <text x="500" y="485" font-family="Inter, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="500">Master the Standard with Practical Guidance | ARN-76668</text>
+</svg>
