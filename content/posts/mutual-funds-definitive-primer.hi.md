@@ -35,7 +35,7 @@ series: ["Fund Your Freedom"]
 
 ### **म्यूचुअल फंड के दस विस्तृत और अनिवार्य सिद्धांत**
 
-![म्यूचुअल फंड मशीन डायग्राम](/images/mutual-funds-definitive-primer-diagram.svg)
+![म्यूचुअल फंड मशीन डायग्राम](/images/mutual-funds-definitive-primer-diagram.hi.svg)
 
 **1. समानता का भ्रम (The Illusion of Equality)**
 
