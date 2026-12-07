@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{ $isHi := eq .Site.Language.Lang "hi" }}
+<div class="fyf-wrap" style="padding-top:40px">
+  <h1 style="font-family:var(--fyf-serif);color:var(--fyf-ink);margin:0 0 24px">{{ .Title }}</h1>
+  <div class="post-grid">
+    {{ range .Pages }}
+    <article class="post-card">
+      <div class="post-meta-row">
+        <span>{{ .Date.Format "2 Jan 2006" }}</span>
+        <span>{{ .ReadingTime }} {{ if $isHi }}मिनट पठन{{ else }}min read{{ end }}</span>
+      </div>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p class="post-excerpt">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 165 }}{{ end }}</p>
+      <a class="fyf-cta-link" href="{{ .RelPermalink }}">{{ if $isHi }}पढ़ें →{{ else }}Read →{{ end }}</a>
+    </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

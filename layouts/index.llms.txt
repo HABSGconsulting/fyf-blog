@@ -1,0 +1,7 @@
+# {{ .Site.Title }}
+Author: Akhilesh Gururani (AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766)
+URL: {{ .Site.BaseURL }}
+
+## Posts
+{{ range where .Site.RegularPages "Section" "posts" }}- {{ .Title }}: {{ .Permalink }}
+{{ end }}

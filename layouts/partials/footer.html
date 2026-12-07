@@ -1,0 +1,36 @@
+{{ $isHi := eq .Site.Language.Lang "hi" }}
+{{ $legalBase := cond $isHi "https://fundyourfreedom.in/hi/legal" "https://fundyourfreedom.in/legal" }}
+<footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <div class="fyf-wrap">
+    <div class="fyf-footer-top">
+      <a class="fyf-brand" href="{{ if $isHi }}https://fundyourfreedom.in/hi/{{ else }}https://fundyourfreedom.in/{{ end }}" style="color:#FFFFFF">
+        <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+        <span>
+          {{ if $isHi }}फंड योर फ्रीडम{{ else }}Fund Your Freedom{{ end }}
+          <span class="fyf-brand-sub" style="color:#9EE6DA">{{ if $isHi }}अपने आने वाले कल को फिर से जीतें।{{ else }}Win Back Your Tomorrows.{{ end }}</span>
+        </span>
+      </a>
+      <div class="fyf-footer-nav">
+        <a href="{{ $legalBase }}/disclosures/" target="_blank" rel="noopener">{{ if $isHi }}प्रकटीकरण{{ else }}Disclosures{{ end }}</a>
+        <a href="{{ $legalBase }}/disclaimer/" target="_blank" rel="noopener">{{ if $isHi }}अस्वीकरण{{ else }}Disclaimer{{ end }}</a>
+        <a href="{{ $legalBase }}/privacy/" target="_blank" rel="noopener">{{ if $isHi }}गोपनीयता{{ else }}Privacy{{ end }}</a>
+        <a href="{{ $legalBase }}/terms/" target="_blank" rel="noopener">{{ if $isHi }}शर्तें{{ else }}Terms{{ end }}</a>
+        <a href="{{ $legalBase }}/grievance/" target="_blank" rel="noopener">{{ if $isHi }}शिकायत निवारण{{ else }}Grievance Redressal{{ end }}</a>
+        <a href="{{ if $isHi }}https://fundyourfreedom.in/hi/contact/{{ else }}https://fundyourfreedom.in/contact/{{ end }}" target="_blank" rel="noopener">{{ if $isHi }}संपर्क{{ else }}Contact{{ end }}</a>
+      </div>
+    </div>
+    <div class="fyf-footer-legal">
+      {{ if $isHi }}
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस ब्लॉग के लेख केवल निवेशक जागरूकता और शिक्षा के लिए हैं; ये निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      {{ else }}
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Articles on this blog are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
+      {{ end }}
+    </div>
+  </div>
+</footer>

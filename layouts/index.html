@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{ $isHi := eq .Site.Language.Lang "hi" }}
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+<div class="fyf-wrap">
+  <section class="blog-hero">
+    <span class="blog-kicker">{{ .Site.Params.heroKicker }}</span>
+    <h1>{{ .Site.Params.heroTitle }}</h1>
+    <p>{{ .Site.Params.heroLead }}</p>
+  </section>
+
+  <section class="post-grid" aria-label="Blog posts">
+    {{ range $posts }}
+    <article class="post-card">
+      <div class="post-meta-row">
+        <span>{{ .Date.Format "2 Jan 2006" }}</span>
+        <span>{{ .ReadingTime }} {{ if $isHi }}मिनट पठन{{ else }}min read{{ end }}</span>
+      </div>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p class="post-excerpt">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 165 }}{{ end }}</p>
+      <a class="fyf-cta-link" href="{{ .RelPermalink }}">{{ if $isHi }}पढ़ें →{{ else }}Read →{{ end }}</a>
+    </article>
+    {{ end }}
+  </section>
+</div>
+{{ end }}

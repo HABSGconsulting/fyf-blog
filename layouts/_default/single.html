@@ -1,0 +1,62 @@
+{{ define "main" }}
+{{ $isHi := eq .Site.Language.Lang "hi" }}
+<div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+<article class="article-wrap">
+  <header class="article-head">
+    {{ with .Params.tags }}
+      <span class="blog-kicker">{{ index . 0 }}</span>
+    {{ end }}
+    <h1>{{ .Title }}</h1>
+    <div class="article-meta">
+      <span>{{ .Date.Format "2 January 2006" }}</span>
+      <span>·</span>
+      <span>{{ .ReadingTime }} {{ if $isHi }}मिनट पठन{{ else }}min read{{ end }}</span>
+      {{ if .IsTranslated }}
+        {{ range .Translations }}
+          <a class="article-lang-pill" href="{{ .RelPermalink }}">
+            {{ if eq .Language.Lang "hi" }}हिंदी में पढ़ें{{ else }}Read in English{{ end }}
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </header>
+
+  <div class="article-body">
+    {{ .Content }}
+  </div>
+
+  {{ if eq .Section "posts" }}
+  <aside class="practice-bridge">
+    <h3>{{ if $isHi }}इस विचार को व्यवहार में परखें{{ else }}Put This Into Practice{{ end }}</h3>
+    <p>
+      {{ if $isHi }}
+        संख्याओं को स्वयं परखने के लिए हमारे इंटरैक्टिव कैलकुलेटर आज़माएँ या इस विषय पर कोई प्रश्न हो तो सीधे संपर्क करें।
+      {{ else }}
+        Test the numbers privately in your browser with our interactive calculators, or reach out if you have a question on mutual fund schemes.
+      {{ end }}
+    </p>
+    <div class="practice-links">
+      <a class="fyf-btn fyf-btn-primary" href="https://math.fundyourfreedom.in/{{ if $isHi }}?lang=hi{{ end }}" target="_blank" rel="noopener">
+        {{ if $isHi }}कैलकुलेटर आज़माएँ →{{ else }}Try Maths for Money →{{ end }}
+      </a>
+      <a class="fyf-btn fyf-btn-ghost" href="https://wa.me/918881851022" target="_blank" rel="noopener">
+        {{ if $isHi }}WhatsApp पर पूछें{{ else }}Ask on WhatsApp{{ end }}
+      </a>
+      <a class="fyf-cta-link" href="mailto:info@fundyourfreedom.in">{{ if $isHi }}ईमेल करें{{ else }}Email me{{ end }}</a>
+    </div>
+  </aside>
+  {{ end }}
+</article>
+
+<script>
+(function () {
+  var bar = document.getElementById("blogProgress");
+  if (!bar) return;
+  window.addEventListener("scroll", function () {
+    var h = document.documentElement;
+    var pct = (h.scrollTop / ((h.scrollHeight - h.clientHeight) || 1)) * 100;
+    bar.style.width = Math.min(100, Math.max(0, pct)) + "%";
+  }, { passive: true });
+})();
+</script>
+{{ end }}

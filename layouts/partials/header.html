@@ -1,0 +1,46 @@
+{{ $isHi := eq .Site.Language.Lang "hi" }}
+<header class="fyf-header">
+  <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <a class="fyf-brand" href="{{ .Site.Home.RelPermalink }}">
+      <img src="/fyf-ui/assets/blog-logo.svg" alt="{{ .Site.Title }} logo" width="42" height="42">
+      <span>
+        {{ .Site.Title }}
+        <span class="fyf-brand-sub">{{ .Site.Params.subtitle }}</span>
+      </span>
+    </a>
+
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+      <nav aria-label="Main Navigation">
+        <ul class="fyf-nav" style="flex-wrap:nowrap">
+          {{ range .Site.Menus.main }}
+            <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+          {{ end }}
+        </ul>
+      </nav>
+
+      <div class="fyf-lang-toggle" aria-label="Language">
+        {{ $currentLang := .Site.Language.Lang }}
+        {{ range .Site.Home.AllTranslations }}
+          {{ $targetURL := .RelPermalink }}
+          {{ $langCode := .Language.Lang }}
+          {{ range $.Translations }}
+            {{ if eq .Language.Lang $langCode }}
+              {{ $targetURL = .RelPermalink }}
+            {{ end }}
+          {{ end }}
+          <a href="{{ if eq $langCode $currentLang }}{{ $.RelPermalink }}{{ else }}{{ $targetURL }}{{ end }}"
+             lang="{{ $langCode }}"
+             {{ if eq $langCode $currentLang }}aria-current="true"{{ end }}>{{ .Language.LanguageName }}</a>
+        {{ end }}
+      </div>
+
+      <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="{{ if $isHi }}WhatsApp करें{{ else }}WhatsApp me{{ end }}">
+        <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+        <span class="fyf-wa-qr-text">
+          <span class="fyf-wa-qr-title">{{ if $isHi }}WhatsApp करें{{ else }}WhatsApp me{{ end }}</span>
+          <span class="fyf-wa-qr-sub">{{ if $isHi }}स्कैन या क्लिक{{ else }}Scan or tap{{ end }}</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</header>

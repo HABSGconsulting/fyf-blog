@@ -1,0 +1,17 @@
+{{ $isHi := eq .Site.Language.Lang "hi" }}
+<div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+  <div class="fyf-wrap">
+    <span>
+      {{ if $isHi }}
+        <b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766
+      {{ else }}
+        <b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766
+      {{ end }}
+    </span>
+    <span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">
+        {{ if $isHi }}AMFI पर ARN सत्यापित करें ↗{{ else }}Verify ARN on AMFI ↗{{ end }}
+      </a>
+    </span>
+  </div>
+</div>

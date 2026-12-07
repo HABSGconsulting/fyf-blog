@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{ $isHi := eq .Site.Language.Lang "hi" }}
+<div class="article-wrap">
+  <h1 style="font-family:var(--fyf-serif);color:var(--fyf-ink);margin:0 0 16px">{{ .Title }}</h1>
+  <input id="blogSearchInput" class="fyf-input" type="search" placeholder="{{ if $isHi }}लेख खोजें...{{ else }}Search articles...{{ end }}" autocomplete="off">
+  <div id="blogSearchResults" style="margin-top:20px"></div>
+</div>
+<script>
+(function () {
+  var idxUrl = "{{ .Site.Home.RelPermalink }}index.json";
+  var inp = document.getElementById("blogSearchInput");
+  var out = document.getElementById("blogSearchResults");
+  var docs = [];
+  fetch(idxUrl).then(function (r) { return r.json(); }).then(function (d) { docs = d || []; });
+  inp.addEventListener("input", function () {
+    var q = (inp.value || "").trim().toLowerCase();
+    if (!q) { out.innerHTML = ""; return; }
+    var hits = docs.filter(function (x) {
+      return ((x.title || "") + " " + (x.summary || "") + " " + (x.tags || []).join(" ")).toLowerCase().indexOf(q) !== -1;
+    });
+    if (!hits.length) {
+      out.innerHTML = '<p style="color:var(--fyf-muted)">{{ if $isHi }}कोई लेख नहीं मिला।{{ else }}No matching articles found.{{ end }}</p>';
+      return;
+    }
+    out.innerHTML = hits.map(function (h) {
+      return '<div class="archive-item"><a href="' + h.permalink + '">' + h.title + '</a><span class="archive-date">' + (h.date || "") + '</span></div>';
+    }).join("");
+  });
+})();
+</script>
+{{ end }}

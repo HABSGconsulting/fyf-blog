@@ -1,36 +1,33 @@
 ---
-title: "The Art of the Inquiry: Why Questions are Your Best Investment"
-date: 2026-05-13T18:00:00+05:30
-draft: false
-tags: ["questions", "investing", "mutual funds", "risk"]
-categories: ["Investment"]
-series: ["Fund Your Freedom"]
+title: "The Art of the Inquiry: 7 Questions to Ask Before You Invest"
+date: 2026-05-16T10:00:00+05:30
+description: "Why asking calm, specific questions protects your capital far better than chasing hot tips."
+tags: ["Decision Making", "Checklist", "Behaviour"]
+author: ["Akhilesh Gururani"]
 ---
 
-### **The Art of the Inquiry: Why Questions are Your Best Investment**
+In India, we ask ten questions before buying a ₹15,000 phone—battery life, service centres, warranty, resale value. Yet when it comes to committing ₹5 lakh of hard-earned savings, many of us hesitate to ask even three basic questions out of politeness or fear of sounding uninformed.
 
-To unravel any complex concept, there is no tool more powerful than the ability to ask questions. In the intricate world of markets and investments, this ability is not just a skill—it is an essential survival tool. Over the years, I have observed that the primary differentiator between those who truly benefit from mutual funds and those who do not is the willingness to seek clarity through inquiry.
+Here is a liberating truth: **in investing, there is no such thing as an embarrassing question.** The only costly question is the one you did not ask before signing the form.
 
-#### **Lessons from the Minefield**
+## 7 Questions That Protect Your Savings
 
-My own understanding was forged in the heat of the early 1990s. Between January 1991 and April 1992, the Indian markets witnessed a spectacular bull run, with the Sensex soaring by nearly 300%. To the inexperienced eye, equity investing seemed like a "cakewalk," blinding many to the brutal downslide that followed. At that time, there were no manuals or structured courses to guide investors through such volatility.
+Keep this short checklist handy whenever you evaluate any mutual fund scheme or financial product:
 
-In those early days of mutual funds, the lack of regulatory depth allowed for schemes to assure returns despite inherent market risks. Thousands of agents, often lacking a true understanding of the products, peddled closed-end equity schemes to people who had no temperament for uncertainty. It was a recipe for disaster—a transition from the safety of fixed deposits into a minefield of risk. The only thing that guided me, and eventually my clients, through this period was a knack for asking questions.
+1. **What exact category is this scheme, and where does it invest?** (Large-cap equity, short-duration debt, hybrid—get clarity on the underlying assets.)
+2. **What is the Riskometer rating, and what could go wrong in a bad year?** Ask specifically how the category behaved during past market downturns, not just during bull runs.
+3. **Does this match my actual time horizon?** Never lock short-term money into a long-horizon category.
+4. **What are the costs and exit loads?** Check the Expense Ratio and whether withdrawing within 12 months carries an exit load.
+5. **How is the person explaining this compensated?** Transparency is simple: a Mutual Fund Distributor earns trail commission from the AMC on regular plans; a SEBI-registered Investment Adviser charges a client fee. Knowing the model builds trust.
+6. **Is there a lock-in period or liquidity restriction?** Know how quickly your money reaches your bank account upon redemption.
+7. **Can I explain this investment in two plain sentences to my spouse or parent?** If the explanation requires complicated jargon, pause before investing.
 
-#### **There is No Such Thing as a "Silly Question"**
+{{< info >}}
+**A Simple Rule of Thumb:** A trustworthy professional welcomes your questions and answers them in plain language. Anyone who rushes you with *"offer closes today"* is giving you the clearest reason to walk away.
+{{< /info >}}
 
-If the goal is to clear a doubt, no question is foolish. I never hesitated to ask questions, even at the risk of appearing uninformed. I would challenge fund managers:
+## Curiosity Is Your Best Safety Belt
 
-* What gives you the confidence to deliver returns better than a fixed deposit?
-* How certain are you that there will be a buyer when you decide to sell your holdings?
-* In a closed-end scheme, can an investor realistically find a buyer if they need to sell before maturity?
+Good investing is not about knowing everything on day one. It is about staying curious enough to understand what you own—so that when markets test your patience, you hold on with clarity rather than blind hope.
 
-While the answers weren't always perfect, they were enough to clear the haze and reveal the true nature of risk. Understanding risk is perhaps the most important lesson an investor can learn, and it is a subject too complex for textbooks alone to handle.
-
-#### **A Right and an Obligation**
-
-Even the U.S. Securities and Exchange Commission (SEC) emphasizes this in their publication, *Ask Questions*. They note that many investors could have avoided significant losses if they had simply asked basic questions from the start.
-
-Arthur Levitt, a noted investment regulator, once remarked that while investors have the right to be treated fairly and get straight answers, they also have an **obligation** to ask questions. You must seek out information and contemplate your own tolerance for risk.
-
-As you look toward the future, say "yes" to informed, careful, realistic, and skeptical long-term investing.
+*Note: Mutual fund investments are subject to market risks, read all scheme related documents carefully.*

@@ -1,0 +1,15 @@
+{{ define "main" }}
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+<div class="article-wrap">
+  <h1 style="font-family:var(--fyf-serif);color:var(--fyf-ink);margin:0 0 24px">{{ .Title }}</h1>
+  {{ range $posts.GroupByDate "2006" }}
+    <h2 style="font-family:var(--fyf-serif);color:var(--fyf-teal-dark);margin:28px 0 10px">{{ .Key }}</h2>
+    {{ range .Pages }}
+      <div class="archive-item">
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <span class="archive-date">{{ .Date.Format "2 Jan 2006" }}</span>
+      </div>
+    {{ end }}
+  {{ end }}
+</div>
+{{ end }}

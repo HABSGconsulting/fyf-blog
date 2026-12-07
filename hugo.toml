@@ -1,0 +1,85 @@
+baseURL = "https://blog.fundyourfreedom.in/"
+title = "Fund Your Freedom Blog"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+summaryLength = 30
+
+[pagination]
+  pagerSize = 10
+
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON", "llms"]
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  author = "Akhilesh Gururani"
+  description = "Thoughtful essays on mutual funds, investor behaviour, and building a life of choice. By Akhilesh Gururani (AMFI-registered MFD, ARN-76668)."
+
+[languages.en]
+  languageName = "EN"
+  weight = 1
+  title = "Fund Your Freedom Blog"
+  [languages.en.params]
+    subtitle = "by Fund Your Freedom"
+    heroKicker = "The Reading Room"
+    heroTitle = "Essays on Clarity, Patience & Compounding."
+    heroLead = "Thoughtful, grounded writing on how mutual funds work, how behaviour shapes outcomes, and how steady investing helps you win back your tomorrows."
+  [[languages.en.menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 1
+  [[languages.en.menu.main]]
+    name = "Archives"
+    url = "/archives/"
+    weight = 2
+  [[languages.en.menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 3
+  [[languages.en.menu.main]]
+    name = "Search"
+    url = "/search/"
+    weight = 4
+  [[languages.en.menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 5
+
+[languages.hi]
+  languageName = "हिंदी"
+  weight = 2
+  title = "फंड योर फ्रीडम ब्लॉग"
+  [languages.hi.params]
+    subtitle = "फंड योर फ्रीडम की प्रस्तुति"
+    heroKicker = "पठन कक्ष"
+    heroTitle = "स्पष्टता, धैर्य और चक्रवृद्धि पर विचार।"
+    heroLead = "म्यूचुअल फंड की कार्यप्रणाली, निवेशक के व्यवहार और नियमित निवेश के माध्यम से अपने आने वाले कल को सुरक्षित करने पर सरल, व्यावहारिक लेख।"
+  [[languages.hi.menu.main]]
+    name = "मुख्य पृष्ठ"
+    url = "/hi/"
+    weight = 1
+  [[languages.hi.menu.main]]
+    name = "संग्रह"
+    url = "/hi/archives/"
+    weight = 2
+  [[languages.hi.menu.main]]
+    name = "विषय"
+    url = "/hi/tags/"
+    weight = 3
+  [[languages.hi.menu.main]]
+    name = "खोज"
+    url = "/hi/search/"
+    weight = 4
+  [[languages.hi.menu.main]]
+    name = "परिचय"
+    url = "/hi/about/"
+    weight = 5

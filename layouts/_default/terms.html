@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="article-wrap">
+  <h1 style="font-family:var(--fyf-serif);color:var(--fyf-ink);margin:0 0 12px">{{ .Title }}</h1>
+  <div class="tag-cloud">
+    {{ range .Data.Terms.Alphabetical }}
+      <a class="tag-chip" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span>({{ .Count }})</span></a>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

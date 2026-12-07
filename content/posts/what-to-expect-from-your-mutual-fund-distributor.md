@@ -1,50 +1,32 @@
 ---
 title: "What to Expect From Your Mutual Fund Distributor"
-date: 2024-01-03T00:00:00+00:00
-draft: false
-tags: ["mutual fund distributor", "investment services", "wealth management"]
-categories: ["Investment"]
-series: ["Fund Your Freedom"]
+date: 2026-05-18T10:00:00+05:30
+description: "A transparent look at the role, responsibilities, and regulatory boundaries of an AMFI-registered Mutual Fund Distributor."
+tags: ["MFD", "Transparency", "Compliance"]
+author: ["Akhilesh Gururani"]
 ---
 
-In an era where information is abundant and executing a transaction is just a click away, many investors ask: "What exactly is the role of a professional in my investment journey?". While it may be tempting to bypass professional support and invest directly, doing so may not be in the best interest of most wealth creators.
+Many Indian investors use the terms "advisor", "agent", and "distributor" interchangeably. Yet under SEBI and AMFI regulations, the distinction is sharp—and knowing it upfront protects both you and the person serving you.
 
-As an **AMFI-registered Mutual Fund Distributor (MFD)**, my role is to act as your partner in navigating the complexities of the market. To build a meaningful relationship, it is vital to align our expectations from the start.
+I am **Akhilesh Gururani**, an AMFI-registered Mutual Fund Distributor (**ARN-76668**). Before anyone starts an SIP through me, I want them to know *exactly* what sits inside my role, how I am paid, and where my boundary ends.
 
-#### The Foundational Services
+## What I Do vs. What I Do Not Do
 
-At a minimum, you should expect your distributor to handle the essential mechanics of your portfolio:
+| Inside My Role (AMFI-Registered MFD) | Outside My Role (Reserved for RIAs / CAs) |
+|---|---|
+| Explain how mutual fund categories, Riskometers, and official scheme documents work | Charge advisory fees or act as a SEBI-registered Investment Adviser (RIA) |
+| Shortlist mutual fund schemes matching the risk profile and time horizon you share | Offer personalized tax, legal, or comprehensive multi-asset advice |
+| Facilitate KYC, onboarding, SIP setup, nominee updates, and redemptions | Promise or project specific returns or corpus outcomes |
+| Provide ongoing servicing, Consolidated Account Statements (CAS), and behavioural check-ins | Guarantee protection against market fluctuations |
 
-* **Scheme Selection:** Identifying funds that are truly suitable for your specific goals.
+## How Compensation Works (Zero Hidden Fees)
 
-* **Portfolio Construction:** Determining the exact share of each fund within your overall investment.
+When you invest in a **Regular Plan** through a Mutual Fund Distributor, the Asset Management Company (AMC) pays a small, ongoing trail commission out of the scheme's Expense Ratio. You pay **no separate invoice** to me.
 
-* **Strategic Timing:** Assisting in determining when to buy or sell a particular fund.
+If you prefer researching, executing, and servicing everything yourself without distributor support, **Direct Plans** exist with a lower Expense Ratio. Both paths are valid; the right choice depends on whether you value ongoing human servicing and behavioural hand-holding.
 
-* **Execution Support:** Facilitating the seamless buying and selling of units.
+## Always Verify Credentials
 
-* **Ongoing Service:** Providing dedicated after-sales support and addressing administrative needs.
+Before working with any distributor, verify their ARN on the official [AMFI Locate Distributor](https://www.amfiindia.com/locate-distributor) portal. Transparency is not a formality—it is the foundation of a multi-decade relationship.
 
-* **Performance Reporting:** Delivering clear analysis and reports on how your wealth is growing.
-
-* **Tax Efficiency:** Assisting with tax planning to ensure your returns are optimized.
-
-#### A Personalized Roadmap
-
-Beyond the basic functions, a dedicated MFD provides a customized experience tailored to your life. This involves:
-
-* **Discovery:** Working with you to discover your personal financial objectives.
-
-* **Comprehensive Assessment:** Evaluating your entire financial situation to ensure your mutual fund strategy complements your other holdings.
-
-* **Custom Design:** Creating a realistic investment plan designed to achieve your specific milestones.
-
-* **Continuous Monitoring:** Tracking your portfolio and recommending adjustments based on capital market conditions or changes in your life.
-
-* **Education:** Providing guidance to help you understand your investments and keep your eyes on the goal, regardless of current market noise.
-
-#### The "Financial Physician"
-
-Perhaps the most critical role of a distributor is to act as a "Financial Physician". This means moving beyond just "risk and return" to understand your fears, aspirations, and the behavioral errors you might be prone to making. Just as a doctor promotes physical health, a distributor promotes financial well-being through empathy and guidance.
-
-Ultimately, the most valuable part of our partnership is often summarized in one simple sentence: **"My job is to protect you from yourself."**.
+*Note: Mutual fund investments are subject to market risks, read all scheme related documents carefully.*
