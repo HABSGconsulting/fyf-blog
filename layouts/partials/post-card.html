@@ -1,0 +1,33 @@
+{{- $isHi := eq .Site.Language.Lang "hi" -}}
+{{- $tag := "" -}}
+{{- with .Params.tags }}{{ $tag = index . 0 }}{{ end -}}
+{{- $tagLower := lower $tag -}}
+<article class="post-card">
+  <div class="post-card-top">
+    <div class="post-ico" aria-hidden="true">
+      {{- if or (in $tagLower "time") (in $tagLower "समय") -}}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+      {{- else if or (in $tagLower "decision") (in $tagLower "inquiry") (in $tagLower "निर्णय") -}}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.8.9c0 1.6-2.3 2.1-2.3 3.6"/><line x1="12" y1="17.5" x2="12.01" y2="17.5"/></svg>
+      {{- else if or (in $tagLower "mfd") (in $tagLower "transparency") (in $tagLower "वितरक") -}}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7l7-4z"/><polyline points="9 12 11 14 15 10"/></svg>
+      {{- else if or (in $tagLower "philosophy") (in $tagLower "दर्शन") -}}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      {{- else -}}
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg>
+      {{- end -}}
+    </div>
+    <span class="fyf-badge">{{ if $tag }}{{ $tag }}{{ else }}{{ if $isHi }}लेख{{ else }}Essay{{ end }}{{ end }}</span>
+  </div>
+
+  <h2>{{ .Title }}</h2>
+
+  <p class="post-excerpt">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 165 }}{{ end }}</p>
+
+  <div class="fyf-highlight">
+    <span class="fyf-highlight-tag">{{ .Date.Format "2 Jan 2006" }} · {{ .ReadingTime }} {{ if $isHi }}मिनट पठन{{ else }}min read{{ end }}</span>
+    <span>{{ with .Params.tags }}{{ delimit . " · " }}{{ end }}</span>
+  </div>
+
+  <a class="fyf-cta-link post-card-link" href="{{ .RelPermalink }}">{{ if $isHi }}पढ़ें →{{ else }}Read →{{ end }}</a>
+</article>

@@ -1,5 +1,5 @@
 baseURL = "https://blog.fundyourfreedom.in/"
-title = "Fund Your Freedom Blog"
+title = "The Reading Room"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
@@ -27,7 +27,7 @@ summaryLength = 30
 [languages.en]
   languageName = "EN"
   weight = 1
-  title = "Fund Your Freedom Blog"
+  title = "The Reading Room"
   [languages.en.params]
     subtitle = "by Fund Your Freedom"
     heroKicker = "The Reading Room"
@@ -57,7 +57,7 @@ summaryLength = 30
 [languages.hi]
   languageName = "हिंदी"
   weight = 2
-  title = "फंड योर फ्रीडम ब्लॉग"
+  title = "पठन कक्ष"
   [languages.hi.params]
     subtitle = "फंड योर फ्रीडम की प्रस्तुति"
     heroKicker = "पठन कक्ष"

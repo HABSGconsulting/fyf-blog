@@ -296,3 +296,44 @@ html[lang="hi"] .article-body {
 @media (max-width: 820px) {
   .post-grid { grid-template-columns: 1fr; }
 }
+
+
+/* ---------- Uniform Calculator-Style Blog Cards + Full-Card Click ---------- */
+.post-card {
+  position: relative;
+  cursor: pointer;
+}
+.post-card:hover {
+  border-color: var(--fyf-teal);
+}
+@supports (grid-template-rows: subgrid) {
+  .post-grid .post-card {
+    grid-row: span 5;
+  }
+}
+.post-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.post-ico {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--fyf-amber-soft);
+  color: var(--fyf-amber);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.post-ico svg {
+  width: 22px;
+  height: 22px;
+}
+.post-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--fyf-radius);
+}
