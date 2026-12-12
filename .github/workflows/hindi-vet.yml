@@ -1,7 +1,7 @@
 name: Hindi Vetting
 
-# Uses the shared checker in HABSGconsulting/fyf-hindi-vetting (pinned to a release tag;
-# pinned to a release tag; upgrade by changing both lines).
+# Uses the shared checker in HABSGconsulting/fyf-hindi-vetting.
+# Pinned to a release tag; upgrade by changing both lines.
 # Repo-specific exceptions go in hindi_register.local.json at the repo root.
 on:
   pull_request:
