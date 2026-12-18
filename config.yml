@@ -1,4 +1,4 @@
-baseURL: "/"
+baseURL: "https://blog.fundyourfreedom.in/"
 title: "Fund Your Freedom Blog"
 copyright: "© 2026 Fund Your Freedom"
 theme: ["hugo-PaperMod"]
