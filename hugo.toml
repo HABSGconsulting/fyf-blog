@@ -2,7 +2,7 @@ baseURL = "https://blog.fundyourfreedom.in/"
 title = "The Reading Room"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
-enableRobotsTXT = true
+enableRobotsTXT = false
 summaryLength = 30
 
 [pagination]
