@@ -1,7 +1,7 @@
 ---
 title: "About"
 date: 2026-05-09T12:00:00+05:30
-description: "Financial guidance and mutual fund insights for wealth creators."
+description: "Plain reading on mutual funds from an AMFI-registered Mutual Fund Distributor."
 author: ["Akhilesh Gururani"]
 draft: false
 hiddenInRss: true
@@ -20,9 +20,9 @@ For millions of wealth creators, that vehicle is the mutual fund.
 {{< advisory >}}
 There is a reason mutual funds are one of the most celebrated financial instruments of our time. They democratize wealth creation, allowing anyone to participate in the growth of the broader economy. Here is why I am so passionate about the positive impact of mutual funds:
 
-**Incredible Diversification:** You don't need a fortune to build a well-rounded portfolio. Mutual funds spread your investment across various sectors and companies, significantly reducing risk while optimizing potential returns.
+**Incredible Diversification:** You don't need a fortune to build a well-rounded portfolio. Mutual funds spread your investment across various sectors and companies, which lowers the effect of any one company. Market risk stays.
 
-**The Magic of Compounding:** By staying invested over the long term, your returns generate their own returns. It is the snowball effect in action, turning steady, disciplined investments into substantial wealth.
+**The Magic of Compounding:** By staying invested over the long term, your returns generate their own returns. It is the snowball effect in action, which works best when it has time. Nothing is assured.
 
 **Unmatched Accessibility:** Whether through a lump sum or a Systematic Investment Plan (SIP), mutual funds are designed to fit your unique cash flow. You can start small and scale up as your income grows.
 

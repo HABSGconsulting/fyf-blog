@@ -7,27 +7,27 @@ categories: ["Investment"]
 series: ["Fund Your Freedom"]
 ---
 
-In an era where information is abundant and executing a transaction is just a click away, many investors ask: "What exactly is the role of a professional in my investment journey?". While it may be tempting to bypass professional support and invest directly, doing so may not be in the best interest of most wealth creators.
+In an era where information is abundant and executing a transaction is just a click away, many investors ask: "What exactly is the role of a professional in my investment journey?". While it may be tempting to bypass professional support and invest directly, some investors prefer to have a person to talk to. Direct Plans are also available and cost less, because no commission is paid from them.
 
-As an **AMFI-registered Mutual Fund Distributor (MFD)**, my role is to act as your partner in navigating the complexities of the market. To build a meaningful relationship, it is vital to align our expectations from the start.
+As an **AMFI-registered Mutual Fund Distributor (MFD)**, my role is to distribute mutual funds, explain how they work, and help with the paperwork and service that follow. I earn commission from fund houses on Regular Plans. To build a meaningful relationship, it is vital to align our expectations from the start.
 
 #### The Foundational Services
 
 At a minimum, you should expect your distributor to handle the essential mechanics of your portfolio:
 
-* **Scheme Selection:** Identifying funds that are truly suitable for your specific goals.
+* **Fund Categories Explained:** Showing how each type of fund works, what it holds and how much risk it carries.
 
-* **Portfolio Construction:** Determining the exact share of each fund within your overall investment.
+* **Risk Profile:** Noting your goals, time and comfort with risk before any scheme is discussed.
 
-* **Strategic Timing:** Assisting in determining when to buy or sell a particular fund.
+* **Costs and Terms:** Explaining expense ratios, exit loads and commission in plain words.
 
 * **Execution Support:** Facilitating the seamless buying and selling of units.
 
 * **Ongoing Service:** Providing dedicated after-sales support and addressing administrative needs.
 
-* **Performance Reporting:** Delivering clear analysis and reports on how your wealth is growing.
+* **Statements:** Helping you read your account statements and reports.
 
-* **Tax Efficiency:** Assisting with tax planning to ensure your returns are optimized.
+* **Tax Papers:** Helping you get your capital gains statement. A qualified tax professional can answer your tax questions.
 
 #### A Personalized Roadmap
 
@@ -35,16 +35,16 @@ Beyond the basic functions, a dedicated MFD provides a customized experience tai
 
 * **Discovery:** Working with you to discover your personal financial objectives.
 
-* **Comprehensive Assessment:** Evaluating your entire financial situation to ensure your mutual fund strategy complements your other holdings.
+* **Full Picture:** Listing what you already hold, so that you can see everything in one place.
 
-* **Custom Design:** Creating a realistic investment plan designed to achieve your specific milestones.
+* **Worked Examples:** Using calculators to show how time, amount and an assumed rate change a result. Nothing is assured.
 
-* **Continuous Monitoring:** Tracking your portfolio and recommending adjustments based on capital market conditions or changes in your life.
+* **Regular Reviews:** Going through your statement with you once a year or when something changes in your life. The decision is always yours.
 
 * **Education:** Providing guidance to help you understand your investments and keep your eyes on the goal, regardless of current market noise.
 
-#### The "Financial Physician"
+#### A Steady Voice
 
-Perhaps the most critical role of a distributor is to act as a "Financial Physician". This means moving beyond just "risk and return" to understand your fears, aspirations, and the behavioral errors you might be prone to making. Just as a doctor promotes physical health, a distributor promotes financial well-being through empathy and guidance.
+A good distributor also listens. Markets fall from time to time, and it helps to have someone who can explain what is happening in calm, plain words, without a promise about what comes next.
 
-Ultimately, the most valuable part of our partnership is often summarized in one simple sentence: **"My job is to protect you from yourself."**.
+Ultimately, the most valuable part of our partnership is often summarized in one simple sentence: **"I explain, you decide."**

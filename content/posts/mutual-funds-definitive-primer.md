@@ -23,7 +23,7 @@ Why would an investor choose a mutual fund over direct investing? The logic rest
 
 **Convenient Diversification:** With a single investment, you can own a slice of dozens of companies or government bonds, spreading your risk instantly.
 
-**Return Potential:** Professional oversight aims to optimize returns compared to passive or unmanaged holdings.
+**Return Potential:** Fund managers aim for better results than the benchmark, but nothing is assured.
 
 | Benefit | Why it matters |
 | --- | --- |
@@ -31,7 +31,7 @@ Why would an investor choose a mutual fund over direct investing? The logic rest
 | Tax Treatment | Capital gains tax is deferred until you sell units; dividends can be attractive for low-income investors. |
 | Diversification | One fund can give exposure to many securities, lowering concentration risk. |
 | Liquidity | Mutual funds are easier to enter and exit than many direct investments. |
-| Return Potential | High-performing funds may justify the cost of active management. |
+| Return Potential | Active funds cost more and may or may not do better than the index. |
 
 ### **The Ten Essential Keys to Understanding Funds**
 
@@ -47,15 +47,15 @@ The most critical step in evaluating any scheme is knowing exactly where it inve
 
 **3. The Mirror Principle (Risk & Return)**
 
-A mutual fund is a pass-through vehicle. Therefore, the expected return and possible risk of a scheme are directly linked to the return and risk of its underlying assets. If you invest in an equity fund, expect the volatility—and the potential—of the stock market.
+A mutual fund is a pass-through vehicle. Therefore, the possible return and risk of a scheme are directly linked to the return and risk of its underlying assets. If you invest in an equity fund, expect the volatility—and the potential—of the stock market.
 
 **4. Taming the NAV Fluctuations**
 
-The Net Asset Value (NAV) represents the daily value of your units. It will fluctuate. The secret to success is not to panic when prices dip or get overly excited when they soar. Over time, these swings tend to average out if the scheme is managed with wisdom and common sense.
+The Net Asset Value (NAV) represents the daily value of your units. It will fluctuate. The secret to success is not to panic when prices dip or get overly excited when they soar. Time can soften these swings, but nothing is assured.
 
 **5. The Expense Ratio Drag**
 
-Every fund house charges an annual fee to manage your money. Expenses can really be a drag, but paying a higher ratio for funds that are consistently beating their benchmarks can be worth every penny. The key is to separate low-value cost from high-value investment.
+Every fund house charges an annual fee to manage your money. Expenses can really be a drag, because it is taken out every year, whether the fund does well or not. Compare the ratio with other schemes of the same category.
 
 **6. Liquidity and Exit Loads**
 
@@ -75,7 +75,7 @@ Investing without a goal is like driving without a destination. Whether it is fo
 
 **10. The Role of a Registered Distributor**
 
-A registered Mutual Fund Distributor (MFD) serves as a guide through this complex landscape. Their role is to help you stay disciplined, navigate the arithmetic of financial planning, and prevent behavioral errors during market volatility.
+A registered Mutual Fund Distributor (MFD) serves as a guide through this complex landscape. Their role is to help you stay disciplined, understand the arithmetic of investing, and prevent behavioral errors during market volatility.
 
 ---
 

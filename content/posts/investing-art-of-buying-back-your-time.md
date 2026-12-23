@@ -37,7 +37,7 @@ Most people view savings as: **Income - Expenses = Savings.**
 
 They pay the landlord, the grocer, and the utility company first, then invest what is left.
 
-I recommend a different approach: **Income - Investment Goal = Expenses.**
+Here is another way to look at it: **Income - Investment Goal = Expenses.**
 
 Your future aspirations should determine your current savings. If you start early and remain disciplined, you will find that thrift and regular investing actually reduce the need to take reckless risks later in life.
 
