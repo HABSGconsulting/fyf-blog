@@ -106,7 +106,14 @@ params:
   ShowPageNums: true
   ShowToc: true
   
-  images: ["images/papermod-cover.png"]
+  images: ["https://fundyourfreedom.in/fyf-ui/assets/logo.png"]
+
+  assets:
+    favicon: "https://fundyourfreedom.in/fyf-ui/assets/favicon.png"
+    favicon16x16: "https://fundyourfreedom.in/fyf-ui/assets/favicon.png"
+    favicon32x32: "https://fundyourfreedom.in/fyf-ui/assets/favicon.png"
+    apple_touch_icon: "https://fundyourfreedom.in/fyf-ui/assets/apple-touch-icon.png"
+    safari_pinned_tab: "https://fundyourfreedom.in/fyf-ui/assets/favicon.png"
 
   homeInfoParams:
     Title: "Welcome to the Reading Room"
