@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ $isHi := eq .Site.Language.Lang "hi" }}
+<div class="fyf-wrap" style="padding-top:56px;padding-bottom:56px">
+  <h1>{{ if $isHi }}यह पृष्ठ नहीं मिला{{ else }}Page not found{{ end }}</h1>
+  <p>{{ if $isHi }}पता अशुद्ध हो सकता है, या पृष्ठ कहीं और चला गया है।{{ else }}The address may be wrong, or the page may have moved.{{ end }}
+    <a href="{{ if $isHi }}/hi/{{ else }}/{{ end }}">{{ if $isHi }}सभी लेख देखें →{{ else }}See all essays →{{ end }}</a></p>
+</div>
+{{ end }}
