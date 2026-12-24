@@ -337,3 +337,6 @@ html[lang="hi"] .article-body {
   inset: 0;
   border-radius: var(--fyf-radius);
 }
+
+/* Amber words are darkened so they can be read on light backgrounds. */
+.blog-kicker, .post-ico, .fyf-highlight-tag { color: #92400E; }
