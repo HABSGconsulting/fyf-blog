@@ -1,1 +1,4 @@
 <style>#fyf-header #theme-toggle{margin:0;height:auto;line-height:0}#fyf-header #theme-toggle svg{vertical-align:middle}</style>
+{{- /* Newer PaperMod sets every sized image to height:auto, which blew up the shared header and footer logos and pushed the page sideways on phones. */ -}}
+<style>#fyf-header .fyfh-brand img,.fyf-sf .fyf-sf-brand img[width][height]{width:auto;height:42px}@media (max-width:900px){#fyf-header .fyfh-brand img{height:36px}}</style>
+<link rel="stylesheet" href="/fonts/noto-sans-devanagari-bff5b4.css">
