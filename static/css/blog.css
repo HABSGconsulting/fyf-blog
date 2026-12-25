@@ -340,3 +340,19 @@ html[lang="hi"] .article-body {
 
 /* Amber words are darkened so they can be read on light backgrounds. */
 .blog-kicker, .post-ico, .fyf-highlight-tag { color: #92400E; }
+
+/* Header: one row on wide screens. Narrower screens wrap, so nothing runs off the side. */
+.blog-bar { gap: 12px; flex-wrap: nowrap; }
+.blog-bar-side { display: flex; align-items: center; gap: 10px; }
+@media (max-width: 960px) {
+  .fyf-header { position: static; }
+  .blog-bar { flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
+  .blog-bar-side { flex-wrap: wrap; max-width: 100%; }
+  .blog-bar-side nav { order: 3; width: 100%; }
+  .blog-bar-side .fyf-nav { gap: 2px; }
+  .blog-bar-side .fyf-nav a { padding: 8px 9px; }
+}
+
+/* Wide tables scroll inside the article, and long web addresses may break. */
+.article-body { overflow-wrap: anywhere; }
+.article-body table { display: block; max-width: 100%; overflow-x: auto; overflow-wrap: normal; }
